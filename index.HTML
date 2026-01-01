@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <script src="https://pl28375660.effectivegatecpm.com/e3/8c/7f/e38c7f79b7aaf6dd463a0701c3924aaa.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year 2026</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&family=Pacifico&family=Mukta:wght@600&display=swap');
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow-x: hidden;
+            font-family: 'Poppins', sans-serif;
+            background: #000;
+            color: #fff;
+        }
+
+        /* Canvas for Firecrackers */
+        #fireworks-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .main-container {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        /* Greeting Card Design */
+        .card {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 30px;
+            border-radius: 20px;
+            backdrop-filter: blur(15px);
+            border: 2px solid rgba(255, 215, 0, 0.5);
+            box-shadow: 0 0 50px rgba(255, 215, 0, 0.2);
+            max-width: 450px;
+            width: 100%;
+            animation: cardEntrance 1.2s ease-out;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin: 0;
+            font-weight: 900;
+            background: linear-gradient(90deg, #ffd700, #ffffff, #ffd700);
+            background-size: 200%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shine 3s linear infinite;
+        }
+
+        .from-section {
+            margin-top: 15px;
+            display: none;
+        }
+
+        .from-text {
+            font-size: 1.1rem;
+            color: #eee;
+        }
+
+        .sender-name {
+            font-family: 'Pacifico', cursive;
+            font-size: 2.2rem;
+            color: #ffd700;
+            text-shadow: 0 0 15px rgba(255, 215, 0, 0.8);
+            margin-top: 5px;
+            animation: bounce 2s infinite;
+        }
+
+        .gif-box img {
+            width: 100%;
+            max-width: 250px;
+            margin-top: 25px;
+            border-radius: 15px;
+            filter: drop-shadow(0 0 10px rgba(255,255,255,0.3));
+        }
+
+        /* Hindi Shayari/Line Style */
+        .hindi-shayari {
+            font-family: 'Mukta', sans-serif;
+            font-size: 1.2rem;
+            color: #f1f1f1;
+            margin: 20px 0;
+            line-height: 1.6;
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.5);
+            background: rgba(255, 215, 0, 0.1);
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        /* Input Area */
+        .share-box {
+            margin-top: 30px;
+            width: 100%;
+            max-width: 400px;
+        }
+
+        input[type="text"] {
+            width: 85%;
+            padding: 15px;
+            border-radius: 30px;
+            border: 2px solid #ffd700;
+            background: rgba(0,0,0,0.6);
+            color: #fff;
+            font-size: 1.1rem;
+            text-align: center;
+            outline: none;
+            margin-bottom: 20px;
+        }
+
+        .btn-share {
+            padding: 15px 40px;
+            border-radius: 35px;
+            border: none;
+            background: linear-gradient(45deg, #25D366, #128C7E);
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 1.1rem;
+            box-shadow: 0 10px 20px rgba(37, 211, 102, 0.4);
+            transition: 0.3s;
+            text-transform: uppercase;
+        }
+
+        .btn-share:hover {
+            transform: scale(1.05);
+            filter: brightness(1.2);
+        }
+
+        #backup-link-area {
+            display: none;
+            margin-top: 20px;
+            background: #111;
+            padding: 15px;
+            border-radius: 12px;
+            border: 1px dashed #ffd700;
+        }
+
+        /* Animations */
+        @keyframes shine { 0% { background-position: 0%; } 100% { background-position: 200%; } }
+        @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+        @keyframes cardEntrance { from { opacity: 0; transform: scale(0.8); } to { opacity: 1; transform: scale(1); } }
+    </style>
+</head>
+<body>
+
+    <canvas id="fireworks-canvas"></canvas>
+
+    <div class="main-container">
+        <div class="card">
+            <h1>Happy New Year 2026</h1>
+            
+            <div id="from-display" class="from-section">
+                <div class="from-text">From</div>
+                <div class="sender-name" id="name-output"></div>
+            </div>
+
+            <div class="gif-box">
+                <img src="new.gif" alt="Happy New Year 2026">
+            </div>
+
+            <!-- Best Hindi Line -->
+            <div class="hindi-shayari">
+                आपकी आँखों में सजे हैं जो भी सपने, <br>
+                और दिल में छुपी हैं जो भी अभिलाषाएं, <br>
+                यह नया साल उन्हें सच कर जाए, <br>
+                आपके लिए हमारी यही हैं शुभकामनाएँ!
+            </div>
+        </div>
+
+        <div class="share-box">
+            <input type="text" id="userInput" placeholder="Apna naam yahan likhein...">
+            <br>
+            <button class="btn-share" onclick="handleShare()">🚀 Share On WhatsApp</button>
+
+            <div id="backup-link-area">
+                <p style="font-size: 0.8rem;">Link copy karein aur WhatsApp par bhejein:</p>
+                <div id="generated-link" style="font-size: 0.7rem; color: #00ffcc; margin-bottom: 10px; word-break: break-all;"></div>
+                <button class="btn-share" style="padding: 8px 20px; font-size: 0.8rem;" onclick="copyLink()">Copy Link</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        window.onload = function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const name = urlParams.get('n');
+            if (name) {
+                document.getElementById('from-display').style.display = 'block';
+                document.getElementById('name-output').innerText = decodeURIComponent(name);
+                document.title = "Happy New Year from " + decodeURIComponent(name);
+            }
+            initFireworks();
+        };
+
+        async function handleShare() {
+            const nameInp = document.getElementById('userInput').value;
+            if (!nameInp) {
+                alert("Kripya apna naam likhein!");
+                return;
+            }
+
+            const shareUrl = window.location.origin + window.location.pathname + "?n=" + encodeURIComponent(nameInp);
+            const shareMsg = `Wishing you a very Happy New Year 2026! 🎇🥂 \nSee my special surprise gift for you here: \n`;
+
+            if (navigator.share) {
+                try {
+                    await navigator.share({
+                        title: 'Happy New Year 2026',
+                        text: shareMsg,
+                        url: shareUrl,
+                    });
+                } catch (err) {
+                    showBackup(shareUrl);
+                }
+            } else {
+                showBackup(shareUrl);
+            }
+        }
+
+        function showBackup(link) {
+            document.getElementById('generated-link').innerText = link;
+            document.getElementById('backup-link-area').style.display = 'block';
+        }
+
+        function copyLink() {
+            const link = document.getElementById('generated-link').innerText;
+            navigator.clipboard.writeText(link).then(() => alert("Link Copy Ho Gayi!"));
+        }
+
+        // Firecrackers Logic
+        function initFireworks() {
+            const canvas = document.getElementById('fireworks-canvas');
+            const ctx = canvas.getContext('2d');
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+
+            let particles = [];
+            class Particle {
+                constructor(x, y, hue) {
+                    this.x = x; this.y = y; this.hue = hue;
+                    this.alpha = 1;
+                    this.velocity = { x: (Math.random() - 0.5) * 10, y: (Math.random() - 0.5) * 10 };
+                    this.friction = 0.95; this.gravity = 0.2;
+                }
+                draw() {
+                    ctx.save(); ctx.globalAlpha = this.alpha;
+                    ctx.beginPath(); ctx.arc(this.x, this.y, 2.5, 0, Math.PI * 2);
+                    ctx.fillStyle = `hsl(${this.hue}, 100%, 50%)`; ctx.fill(); ctx.restore();
+                }
+                update() {
+                    this.velocity.x *= this.friction; this.velocity.y *= this.friction;
+                    this.velocity.y += this.gravity; this.x += this.velocity.x; this.y += this.velocity.y;
+                    this.alpha -= 0.01;
+                }
+            }
+            function createExplosion() {
+                const x = Math.random() * canvas.width;
+                const y = Math.random() * (canvas.height * 0.6);
+                const hue = Math.random() * 360;
+                for (let i = 0; i < 50; i++) { particles.push(new Particle(x, y, hue)); }
+            }
+            function animate() {
+                requestAnimationFrame(animate);
+                ctx.fillStyle = 'rgba(0, 0, 0, 0.15)';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+                particles.forEach((p, i) => {
+                    if (p.alpha > 0) { p.update(); p.draw(); } 
+                    else { particles.splice(i, 1); }
+                });
+                if (Math.random() < 0.04) createExplosion();
+            }
+            animate();
+            window.addEventListener('resize', () => { canvas.width = window.innerWidth; canvas.height = window.innerHeight; });
+        }
+    </script>
+</body>
+</html>
+<script>
+  atOptions = {
+    'key' : '412af9c3e7287e8f9fbebdcae5c76c4e',
+    'format' : 'iframe',
+    'height' : 60,
+    'width' : 468,
+    'params' : {}
+  };
+</script>
+<script src="https://www.highperformanceformat.com/412af9c3e7287e8f9fbebdcae5c76c4e/invoke.js"></script>
